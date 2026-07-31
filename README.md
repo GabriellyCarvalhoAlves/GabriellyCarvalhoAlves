@@ -1,4 +1,6 @@
 <div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=FFC0CB&height=120&section=footer"/>
+
 ┎┈┈┈┈┈┈┈୨♡୧┈┈┈┈┈┈┈┒
 
 <div align="center">
@@ -7,7 +9,7 @@
 
 <br>
 
-🌸 **Estudante de Tecnologia** • 💗 **Entusiasta de Front-end** • 🎨 **Apaixonada por UI/UX**
+🌸 **Estudante de Desenvolvimento de Sistemas** • 💗 **Entusiasta de Front-end** • 🎨 **Apaixonada por UI/UX**
 
 </div>
 </div>
@@ -86,7 +88,7 @@ Estou sempre em busca de novos conhecimentos, desafios e oportunidades para evol
 
 ### 🌸 Obrigada pela visita! 🌸
 
-*"Grandes sonhos começam com pequenos passos."* 💗
+*"Faça como um programador. Quando tudo está errado e confuso, apague tudo e recomece do zero."* 
 
 ┖┈┈┈┈┈┈┈୨♡୧┈┈┈┈┈┈┈┚
 
