@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=24&duration=3500&pause=1000&color=FF69B4&center=true&vCenter=true&width=700&lines=Nihao%2C+eu+sou+a+Gabrielly+%F0%9F%8E%80;Bem-vindo(a)+ao+meu+perfil!+%F0%9F%92%97;Estudante+de+Tecnologia+%F0%9F%92%BB;Futura+Desenvolvedora+Front-end+%F0%9F%8C%B8"/>
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=24&duration=3500&pause=1000&color=FF69B4&center=true&vCenter=true&width=700&lines=Oi%2C+eu+sou+a+Gabrielly+%F0%9F%8E%80;Bem-vindo(a)+ao+meu+perfil!+%F0%9F%92%97;Estudante+de+Tecnologia+%F0%9F%92%BB;Futura+Desenvolvedora+Front-end+%F0%9F%8C%B8"/>
 
 <br>
 
