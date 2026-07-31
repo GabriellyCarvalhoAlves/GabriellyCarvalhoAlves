@@ -1,6 +1,9 @@
 <div align="center">
+<div align="center">
 
-# ₊˚⊹♡ Welcome to my profile! ♡⊹˚₊
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=6,11,20,24,30&text=₊˚⊹♡%20Welcome%20to%20my%20profile!%20♡⊹˚₊&fontColor=FFB6E6&fontSize=38&animation=twinkling&fontAlignY=38"/>
+
+</div>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=FF69B4&center=true&vCenter=true&width=550&lines=Hi!+I'm+Gabrielly+%F0%9F%8E%80;Technology+Student+%F0%9F%92%BB;Future+Front-end+Developer+%F0%9F%8C%B8;Always+learning+new+things+%F0%9F%92%97"/>
 
