@@ -49,28 +49,6 @@ Estou sempre em busca de novos conhecimentos, desafios e oportunidades para evol
 
 ---
 
-## 🌸 Estatísticas do GitHub
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=gabriellyalvescarvalho07&show_icons=true&theme=rose_pine&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabriellyalvescarvalho07&layout=compact&theme=rose_pine&hide_border=true"/>
-
-</div>
-
----
-
-## 💕 Sequência de Contribuições
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats-eight.vercel.app/?user=gabriellyalvescarvalho07&theme=rose-pine&hide_border=true"/>
-
-</div>
-
----
-
 ## 💕 Sequência de Contribuições
 
 <div align="center">
