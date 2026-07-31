@@ -1,7 +1,9 @@
 <div align="center">
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=6,11,20,24,30&text=₊˚⊹♡%20Welcome%20to%20my%20profile!%20♡⊹˚₊&fontColor=FFB6E6&fontSize=38&animation=twinkling&fontAlignY=38"/>
+<img src="https://capsule-render.vercel.app/api?type=blur&height=220&color=FF69B4&text=₊˚⊹♡%20Welcome%20to%20my%20profile!%20♡⊹˚₊&fontColor=FFFFFF&fontSize=40&animation=twinkling"/>
+
+</div>
 
 </div>
 
