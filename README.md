@@ -1,9 +1,6 @@
 <div align="center">
-<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=blur&height=220&color=FF69B4&text=₊˚⊹♡%20Welcome%20to%20my%20profile!%20♡⊹˚₊&fontColor=FFFFFF&fontSize=40&animation=twinkling"/>
-
-</div>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&pause=1200&color=FF69B4&center=true&vCenter=true&width=900&lines=₊˚⊹♡+Welcome+to+my+profile!+♡⊹˚₊;🌸+Gabrielly+🌸;💻+Front-end+Developer+in+Progress+💗;🎀+Code+.+Create+.+Dream+🎀"/>
 
 </div>
 
@@ -35,7 +32,7 @@ I have also completed courses in **Digital Marketing** and **Information Technol
 
 🌷 JavaScript
 
-🌷 Git & GitHub
+🌷 GitHub
 
 🌷 Responsive Web Design
 
