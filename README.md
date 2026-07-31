@@ -1,43 +1,45 @@
 <div align="center">
+┎┈┈┈┈┈┈┈୨♡୧┈┈┈┈┈┈┈┒
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&customColorList=12,20,24,25,30&text=₊˚⊹♡%20Welcome%20to%20my%20profile!%20♡⊹˚₊&fontColor=FFFFFF&fontSize=40&animation=twinkling&fontAlignY=38"/>
+# ₊˚⊹♡ Seja bem-vindo(a) ao meu perfil! ♡⊹˚₊
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1200&color=FF69B4&center=true&vCenter=true&width=700&lines=🎀+Hi!+I'm+Gabrielly;💻+Systems+Development+Student;🌸+Future+Front-end+Developer;💖+UI%2FUX+Enthusiast;✨+Always+learning+new+things"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=FF69B4&center=true&vCenter=true&width=650&lines=Olá!+Eu+sou+a+Gabrielly+🎀;Estudante+de+Tecnologia+💻;Futura+Desenvolvedora+Front-end+🌸;Sempre+aprendendo+coisas+novas+💗"/>
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=gabriellyalvescarvalho07&label=Profile+Views&color=ff69b4&style=for-the-badge"/>
-</p>
-
-### 🌸 Technology Student • 💗 Front-end Enthusiast • 🎨 UI/UX Lover
+🌸 **Estudante de Tecnologia** • 💗 **Entusiasta de Front-end** • 🎨 **Apaixonada por UI/UX**
 
 </div>
 
 ---
 
-# 🌷 About Me
+## 🌷 Sobre mim
 
-🎀 Hi! I'm **Gabrielly**.
+Olá! Meu nome é **Gabrielly**.
 
-💻 Systems Development student at **SENAI A. Jacob Lafer**.
+Sou estudante de **Desenvolvimento de Sistemas** no **SENAI A. Jacob Lafer**.
 
-📚 I have completed courses in **Digital Marketing** and **Information Technology**, and I'm currently studying **Advanced English**.
+Também concluí cursos de **Marketing Digital** e **Informática**, além de estar cursando **Inglês Avançado**.
 
-💖 I'm passionate about creating beautiful, responsive and user-friendly websites while constantly improving my programming skills.
-
----
-
-# 🌸 Currently Learning
-
-- 🌷 HTML5
-- 🌷 CSS3
-- 🌷 JavaScript
-- 🌷 Git & GitHub
-- 🌷 Responsive Web Design
-- 🌷 UI/UX Design
+Estou sempre em busca de novos conhecimentos, desafios e oportunidades para evoluir como desenvolvedora e criar projetos cada vez mais criativos.
 
 ---
 
-# 🎀 Technologies
+## 🌸 Atualmente estudando
+
+⸻ HTML5
+
+⸻ CSS3
+
+⸻ JavaScript
+
+⸻ Git & GitHub
+
+⸻ Design Responsivo
+
+⸻ UI/UX Design
+
+---
+
+## 🎀 Tecnologias
 
 <div align="center">
 
@@ -47,11 +49,11 @@
 
 ---
 
-# 📊 GitHub Stats
+## 🌸 Estatísticas do GitHub
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=gabriellyalvescarvalho07&show_icons=true&theme=rose_pine&hide_border=true&rank_icon=github"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=gabriellyalvescarvalho07&show_icons=true&theme=rose_pine&hide_border=true"/>
 
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabriellyalvescarvalho07&layout=compact&theme=rose_pine&hide_border=true"/>
 
@@ -59,7 +61,7 @@
 
 ---
 
-# 🔥 GitHub Streak
+## 💕 Sequência de Contribuições
 
 <div align="center">
 
@@ -69,12 +71,12 @@
 
 ---
 
-# 🌸 Connect with Me
+## 💌 Entre em contato
 
 <div align="center">
 
 <a href="mailto:SEUEMAIL@gmail.com">
-<img src="https://img.shields.io/badge/Email-FFC0CB?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/E--mail-FFC0CB?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://instagram.com/SEUINSTAGRAM">
@@ -91,12 +93,12 @@
 
 <div align="center">
 
-## 💖 Thanks for visiting my profile!
+### 🌸 Obrigada pela visita! 🌸
 
-*"Dream big, stay kind and keep coding."* 🌸
+*"Grandes sonhos começam com pequenos passos."* 💗
 
-🌷 🎀 💗 ⭐ 🍓 🧸 ☁️ ✨ 🌸
+┖┈┈┈┈┈┈┈୨♡୧┈┈┈┈┈┈┈┚
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=FFC0CB"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=FFC0CB&height=120&section=footer"/>
 
 </div>
