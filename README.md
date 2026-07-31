@@ -65,6 +65,16 @@ Estou sempre em busca de novos conhecimentos, desafios e oportunidades para evol
 
 <div align="center">
 
+<img src="https://github-readme-streak-stats-eight.vercel.app/?user=gabriellyalvescarvalho07&theme=rose-pine&hide_border=true"/>
+
+</div>
+
+---
+
+## 💕 Sequência de Contribuições
+
+<div align="center">
+
 <img src="https://streak-stats.demolab.com?user=gabriellyalvescarvalho07&theme=rose-pine&hide_border=true"/>
 
 </div>
