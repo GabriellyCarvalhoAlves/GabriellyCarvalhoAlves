@@ -1,46 +1,43 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&pause=1200&color=FF69B4&center=true&vCenter=true&width=900&lines=₊˚⊹♡+Welcome+to+my+profile!+♡⊹˚₊;🌸+Gabrielly+🌸;💻+Front-end+Developer+in+Progress+💗;🎀+Code+.+Create+.+Dream+🎀"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&customColorList=12,20,24,25,30&text=₊˚⊹♡%20Welcome%20to%20my%20profile!%20♡⊹˚₊&fontColor=FFFFFF&fontSize=40&animation=twinkling&fontAlignY=38"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1200&color=FF69B4&center=true&vCenter=true&width=700&lines=🎀+Hi!+I'm+Gabrielly;💻+Systems+Development+Student;🌸+Future+Front-end+Developer;💖+UI%2FUX+Enthusiast;✨+Always+learning+new+things"/>
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=gabriellyalvescarvalho07&label=Profile+Views&color=ff69b4&style=for-the-badge"/>
+</p>
+
+### 🌸 Technology Student • 💗 Front-end Enthusiast • 🎨 UI/UX Lover
 
 </div>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=FF69B4&center=true&vCenter=true&width=550&lines=Hi!+I'm+Gabrielly+%F0%9F%8E%80;Technology+Student+%F0%9F%92%BB;Future+Front-end+Developer+%F0%9F%8C%B8;Always+learning+new+things+%F0%9F%92%97"/>
+---
 
-🌸 **Technology Student** • 💗 **Front-end Enthusiast** • 🎨 **UI/UX Lover**
+# 🌷 About Me
 
-</div>
+🎀 Hi! I'm **Gabrielly**.
+
+💻 Systems Development student at **SENAI A. Jacob Lafer**.
+
+📚 I have completed courses in **Digital Marketing** and **Information Technology**, and I'm currently studying **Advanced English**.
+
+💖 I'm passionate about creating beautiful, responsive and user-friendly websites while constantly improving my programming skills.
 
 ---
 
-## 🌷 About Me
+# 🌸 Currently Learning
 
-🎀 Hi! My name is **Gabrielly**.
-
-I'm a **Systems Development** student at **SENAI A. Jacob Lafer**.
-
-I have also completed courses in **Digital Marketing** and **Information Technology**, and I'm currently studying **Advanced English**.
-
-💖 I'm always looking for opportunities to learn, improve my skills, and create beautiful projects through programming.
-
----
-
-## 🌸 Currently Learning
-
-🌷 HTML5
-
-🌷 CSS3
-
-🌷 JavaScript
-
-🌷 GitHub
-
-🌷 Responsive Web Design
-
-🌷 UI/UX Design
+- 🌷 HTML5
+- 🌷 CSS3
+- 🌷 JavaScript
+- 🌷 Git & GitHub
+- 🌷 Responsive Web Design
+- 🌷 UI/UX Design
 
 ---
 
-## 🎀 Technologies
+# 🎀 Technologies
 
 <div align="center">
 
@@ -50,11 +47,11 @@ I have also completed courses in **Digital Marketing** and **Information Technol
 
 ---
 
-## 🌸 GitHub Stats
+# 📊 GitHub Stats
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=gabriellyalvescarvalho07&show_icons=true&theme=rose_pine&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=gabriellyalvescarvalho07&show_icons=true&theme=rose_pine&hide_border=true&rank_icon=github"/>
 
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabriellyalvescarvalho07&layout=compact&theme=rose_pine&hide_border=true"/>
 
@@ -62,7 +59,7 @@ I have also completed courses in **Digital Marketing** and **Information Technol
 
 ---
 
-## 💕 GitHub Streak
+# 🔥 GitHub Streak
 
 <div align="center">
 
@@ -72,7 +69,7 @@ I have also completed courses in **Digital Marketing** and **Information Technol
 
 ---
 
-## 💌 Connect with me
+# 🌸 Connect with Me
 
 <div align="center">
 
@@ -94,10 +91,12 @@ I have also completed courses in **Digital Marketing** and **Information Technol
 
 <div align="center">
 
-### 🌸 Thanks for visiting my profile! 🌸
+## 💖 Thanks for visiting my profile!
 
-*"Dream big, stay kind and keep coding."* 💗
+*"Dream big, stay kind and keep coding."* 🌸
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=FFC0CB&height=120&section=footer"/>
+🌷 🎀 💗 ⭐ 🍓 🧸 ☁️ ✨ 🌸
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=FFC0CB"/>
 
 </div>
