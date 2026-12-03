@@ -9,7 +9,7 @@
 
 <br>
 
-🌸 **Estudante de Desenvolvimento de Sistemas** • 💗 **Entusiasta de Front-end** • 🎨 **Apaixonada por UI/UX**
+ **Estudante de Desenvolvimento de Sistemas** •  **Entusiasta de Front-end** •  **Apaixonada por UI/UX**
 
 </div>
 </div>
